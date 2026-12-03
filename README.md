@@ -1,8 +1,8 @@
 # NPC Expansion for HumanitZ
 
-> **Updated for HumanitZ 1.1Z.** NPC Expansion 1.1.2 is out, made for the HumanitZ 1.1Z update. Sorry for the wait: I've been very busy lately, and this update took longer than I wanted. Thank you for your patience!
+> **Updated for HumanitZ 1.1Z.** NPC Expansion 1.1.3 is out, made for the HumanitZ 1.1Z update. Sorry for the wait: I've been very busy lately, and this update took longer than I wanted. Thank you for your patience!
 >
-> Updating from 1.1.1 or 1.0.0? Your world carries over (see below). The server and every player need the same version.
+> Updating from an older version? Your world carries over (see below). The server and every player need the same version.
 
 > **The world was never empty. Now it's alive.**
 
@@ -17,16 +17,27 @@ None of it shows you a number. You find out how people feel by talking to them a
 ## Downloads
 
 - **Nexus Mods:** [nexusmods.com/humanitz/mods/180](https://www.nexusmods.com/humanitz/mods/180)
-- **GitHub:** [latest release](https://github.com/Lionademais/humanitz-npc-expansion/releases/latest) (1.1.2)
+- **GitHub:** [latest release](https://github.com/Lionademais/humanitz-npc-expansion/releases/latest) (1.1.3)
 
 | File | For |
 |---|---|
-| `NPCExpansion_Client_v1.1.2.zip` | every player (single-player, hosted and dedicated) |
-| `NPCExpansion_DedicatedServer_v1.1.2.zip` | dedicated server only (needs [NPC Mechanics on Dedicated Server](https://github.com/Lionademais/humanitz-npc-community-fix)) |
+| `NPCExpansion_Client_v1.1.3.zip` | every player (single-player, hosted and dedicated). About 45 MB: the new animations are inside |
+| `NPCExpansion_DedicatedServer_v1.1.3.zip` | dedicated server only (needs [NPC Mechanics on Dedicated Server](https://github.com/Lionademais/humanitz-npc-community-fix)) |
 | `NPCExpansion_CameraFreedomPatch_NoMechanics_v1.0.0.zip` | optional: players with "Player and Vehicle Camera - Unlocked" and without the NPC Mechanics client (see below) |
 | `NPCExpansion_4TierVehicleCameraPatch_v1.0.0.zip` | optional: players who also use the mod "4 Tier Vehicle Camera" (see below) |
 
 Checksums: `SHA256SUMS.txt`. Source code will be added to this repository later.
+
+## New in 1.1.3
+- **A clan that grows:** five levels from Camp to Haven, with a level panel, small perks and a price to pay, and a feast when you go up.
+- **Your own crest:** design it at the new Sewing table and see it on your flags, towers and gates.
+- **A name among your neighbours:** every community calls your clan something, earned by what you did to them.
+- **Guests and weddings:** a Guest shelter for visitors, refugees and envoys, and couples at your base who ask to get married.
+- **Rare funny stories:** a hidden still, tin-can alarms, a thieving dog, the chicken war... and nicknames that stick.
+- **Prisoners who might lie:** three ways to interrogate, real searches, and things to learn before time runs out.
+- **A base that looks alive:** a rebuilt daily routine and around 200 new animations.
+- **Plays well with others:** BetterTrade, stack and weight mods and items from other mods, plus a detailed in-game guide and a broom that really sweeps.
+- **Bug fixes:** including the item duplication in NPC pockets (saves clean themselves) and a new world that inherited an old one's factions.
 
 ## New in 1.1.2
 - **The Office and sorted chests:** build an Office, put someone on Manage stock, and the base gets organized: categories are worked out from what your chests already hold and the names you gave them, and people carry the stacks to the right chest themselves. A top-down map of the base, a panel under every chest, and the clan cars in the same place.
@@ -60,7 +71,7 @@ Checksums: `SHA256SUMS.txt`. Source code will be added to this repository later.
 - **Save safety:** the mod's save is versioned and backed up before any conversion.
 - **Lighter and more compatible:** optimizations for the settlements and the server, and it now works with mods that replace the player character, such as camera mods.
 
-Full list in the [release notes](https://github.com/Lionademais/humanitz-npc-expansion/releases/tag/v1.1.2) and on the Nexus page (Logs tab).
+Full list in the [release notes](https://github.com/Lionademais/humanitz-npc-expansion/releases/tag/v1.1.3) and on the Nexus page (Logs tab).
 
 ## Requirements
 - **Single-player and hosted games:** this mod alone. Everyone who joins a hosted game needs it too.
@@ -196,10 +207,10 @@ Server steps:
 - Disable the mod before joining servers that don't run it.
 - Step-by-step instructions are also in LEIA-ME.txt inside each zip (English + Portuguese).
 
-## Updating from 1.1.1 or 1.0.0
+## Updating from an older version
 1. **Single-player or hosted:** update the client (in Vortex, or replace the pak in ~mods).
-2. **Dedicated server:** stop the server and replace the four NPCExpansion_Server_P files. Coming from 1.0.0, also update NPC Mechanics on the server (Pak-Only 1.1.3 or Native 1.0.11). Every player updates the NPC Expansion client to 1.1.2 and uses the NPC Mechanics client 1.0.9.
-3. Open your world as usual: it carries over. From 1.1.1 there is nothing else to do. From 1.0.0, the first time, the mod keeps a copy of the old save (`<world>_HZX_v1.sav`) and converts it by itself.
+2. **Dedicated server:** stop the server and replace the four NPCExpansion_Server_P files. Coming from 1.0.0, also update NPC Mechanics on the server (Pak-Only 1.1.3 or Native 1.0.11). Every player updates the NPC Expansion client to 1.1.3 and uses the NPC Mechanics client 1.0.9.
+3. Open your world as usual: it carries over. From 1.1.1 or 1.1.2 there is nothing else to do (fake items left by the old duplication bug are removed when the first player joins). From 1.0.0, the first time, the mod keeps a copy of the old save (`<world>_HZX_v1.sav`) and converts it by itself.
 
 ## Optional: camera mod patches
 
@@ -238,13 +249,17 @@ Credits: 4 Tier Vehicle Camera is by bailing. This patch contains that mod's pla
 - In a map stable with an invisible block at the back, the horse stays closer to the entrance, still under the roof.
 
 ## Compatibility
-NPC Expansion changes very little of the game itself: BP_HmzPlayerController, BP_KaiHumanAI_Base and BTask_MoveToFriendly. Everything else is new content of its own. Other mods that replace those same assets may conflict (NPC Mechanics is made to work with it, and 4 Tier Vehicle Camera has a patch above). Since 1.1.1 it also works with mods that replace the player character, such as camera mods.
+NPC Expansion changes very little of the game itself: BP_HmzPlayerController, BP_PlayerControllerMenu (client only, for the guide on the title screen), BP_KaiHumanAI_Base and BTask_MoveToFriendly. Everything else is new content of its own. Other mods that replace those same assets may conflict (NPC Mechanics is made to work with it, and 4 Tier Vehicle Camera has a patch above).
+
+- **[BetterTrade](https://www.nexusmods.com/humanitz/mods/89)** (by Wwww98): trading with a game trader opens the NPC Expansion trade screen with BetterTrade's features, and the server checks every trade. If you also use the NPC Mechanics client, add the BetterTrade patch from the [NPC Mechanics page](https://www.nexusmods.com/humanitz/mods/171).
+- Items from other mods count as food, gifts and chest categories. Stack and weight mods, such as mod 121, work too. Since 1.1.1 it also works with mods that replace the player character, such as camera mods.
 
 ## Transparency: made with AI assistance
 This mod was developed with the help of AI tools, including the mod's translations (not reviewed by native speakers, so corrections are welcome) and the cover art at the top of this page, which is AI-generated illustration, not in-game footage. The screenshots on the Nexus page are from the actual game with the mod. I tested everything myself in single-player and on a dedicated server.
 
 ## Links and credits
 - GitHub (downloads with checksums): [github.com/Lionademais/humanitz-npc-expansion](https://github.com/Lionademais/humanitz-npc-expansion)
+- Animations and props: CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), Mixamo (Adobe), and CC0 props and textures from Poly Haven (polyhaven.com). Full list in LEIA-ME.txt inside the client zip.
 - Interface font: Manrope, under the SIL Open Font License 1.1 (license file included in the zips).
 
 ## Feedback
