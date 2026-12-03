@@ -1,0 +1,62 @@
+━━━━━━  NEW: CLAN LEVEL  ━━━━━━
+Your clan grows through five levels: Camp, Shelter, Hamlet, Village and Haven. The level rests on five pillars (people, bonds, food, connections and walls) and the new level panel in the Overview shows what is still missing for the next one.
+Each level brings small perks (daily morale, better prices with traders, faster craft training) and a price to pay as you grow: communities ask more of a big clan, and so do threats.
+The level never drops: what the clan has done stays. A crisis (hunger, losing people, a recent death) shows on the shield and pauses the gains until it passes.
+Reaching a level is celebrated with a feast at the campfire and a banner at the top of the screen, once for each clan player. Clans from older saves get their level from what they already did.
+━━━━━━  NEW: CLAN CREST AND BANNERS  ━━━━━━
+New: the Sewing table. Design your clan crest with patterns, symbols, colors, size, position, outline and a worn, patched or torn finish. Everyone in the clan except Recruits can save it.
+The crest goes on the clan flag of every base, on watchtowers and platforms, on gates (also in the build preview) and on the shield in the Community tab. A level plaque hangs on the flagpole.
+The clan flag now rises by itself with the clan level and never goes down.
+━━━━━━  NEW: WHAT YOUR NEIGHBOURS CALL YOU  ━━━━━━
+Each community gives your clan a name for what you did to them, good or bad (from "The ones who came to help" to "Executioners"). You see it in the Relations tab and in the Overview, and you hear it from spokespeople and visitors. Bad names fade with time and amends.
+━━━━━━  NEW: GUEST SHELTER  ━━━━━━
+New building: the Guest shelter, covered, with two beds, a door and a lamp. Someone who wants to join, refugees from the road or an envoy from another community can be offered a bed for the night, with dinner from your chests.
+A night under your roof can reveal something about the guest, and an envoy treated well goes home trusting you more. Rarely, a guest steals, brings news, or helps you fight off a night attack.
+━━━━━━  NEW: WEDDINGS  ━━━━━━
+A couple from your base can ask to get married: a feast with real food from the chests, a simple ceremony or "not now". The ceremony happens at the base with everyone free gathered around, vows and all, in all 10 languages. It also happens if nobody from the clan is nearby.
+Spouses show on the member sheet and on the tombstone, a couple in crisis can split up, and a married member with the spouse at the base is less likely to leave.
+━━━━━━  NEW: RARE FUNNY STORIES  ━━━━━━
+Very rare, never during a crisis, each one only once per world: the war over the last good can, a hidden still, a survival manual read at the campfire, an impostor, tin-can alarms, a sleepwalker, someone stuck in the outhouse, a horse that picks its rider, a thieving dog, a mascot, a chatty prisoner, a doomsday radio host, an impossible peddler, the chicken war between two neighbours, a camp that worships a sign, and a wedding that goes wrong.
+Nicknames stick for good, and show on the tombstone.
+━━━━━━  NEW: PRISONERS AND INTERROGATION  ━━━━━━
+Three ways to ask: press, talk or offer food or medicine. Traits change how well each one works. Prisoners can lie: what they tell you stays unconfirmed until you check it.
+New things to learn, for a limited time: their pantry, a supply run they are on, a weak point in their gate.
+Searching shows the person's real inventory in the game's loot window; what you take is gone from them. Bandits can be taken along, jailed and searched too. Hands tied behind the back, new prisoner poses.
+━━━━━━  NEW: CONSEQUENCES AND FIGHTS  ━━━━━━
+Hurting, killing and executing now follow one scale, theft and extortion have a cost, and there is one rule for witnesses. Many smaller consequences were added: the clan's reputation, members who come back, the expelled who can be taken in, the wall that held.
+Hitting someone who follows you, or an ally while zombies are around, no longer counts as aggression. Saving someone from a zombie or healing them improves the relationship.
+Raids now come with a plan (loot, revenge, break the defence), sized by the community and by your base, and give up when the wall holds.
+━━━━━━  NEW: LIFE AT THE BASE  ━━━━━━
+Daily routine rebuilt: everyone has a place, weather and season move meals and the campfire circle under a roof, hunger, sleep, dirt, cold and mood change what people do, and each kind of workbench has its own animations.
+Conversations in pairs and in threes, free time spent on what each person likes (coffee, sewing, guitar with real music, magazines...), real rest, training and the campfire at night.
+Around 200 new animations (motion capture from CMU and Mixamo), sitting and standing up transitions, gestures that match the personality, and tools held in the hand the way the game holds them. Players without them see the game's own animations.
+People who cannot reach their work keep trying other ways and never give up their job for it. Nobody slides with still legs, and NPCs wait behind you instead of walking through you.
+Idle watchers go to the nearest free watchtower by themselves.
+━━━━━━  NEW: EXPEDITIONS, HORSES AND DOGS  ━━━━━━
+Expeditions last the period you chose, the risk is rolled per person (a dog helps the most), and vehicles bring more but cost fuel and wear. Vehicle loot stays in the trunk or saddlebag for the Office to unload (new "Take out of saddlebags" queue).
+Horses and dogs belong to a player: the mod only uses another clan player's animal if the owner lends it ("My animals" on the Task board). Animals return to the stable or doghouse, and a lost animal is reported to its owner.
+━━━━━━  NEW: CHEST TIDYING  ━━━━━━
+"Free" chests send items back to the right category chest, and the chest panel shows what is out of place.
+The "Categories and rules" tab was reorganized: a clean category list, a short form with drop-down lists, the item grid always on the right with filters in two lists, base rules in a small window, and Esc goes back one step at a time.
+━━━━━━  NEW: SCREENS  ━━━━━━
+Overview in three columns with the level panel; the Community tab always opens on the Overview; a new Clan tab with one selection and only its actions; scroll bars in conversations; zoom and hidden roof inside the Guest shelter and the infirmary.
+Escorting someone who asked for help now leaves a temporary mark on the map.
+━━━━━━  NEW: COMPATIBILITY  ━━━━━━
+Compatible with BetterTrade (mod 89): with it installed, trading with a game trader opens the NPC Expansion trade screen with BetterTrade's features (several items at once, live totals, change paid in money, typed amounts, "Restock" for the host). The server checks every trade. Players who also use NPC Mechanics need the optional "BetterTrade patch" from the NPC Mechanics page.
+Items from other mods count as food, gifts and chest categories, with their own names and icons. Stack and weight mods such as mod 121 work, and big amounts fit in the trade slots.
+The "NPC Expansion" tab of the Survival Guide now has 13 pages with screenshots, in all 10 languages, also on the title screen.
+━━━━━━  FIXED: BUGS FROM 1.1.2  ━━━━━━
+Item duplication in NPC pockets: followers, patients in the infirmary and tower watchers piled up fake items while eating and drinking, and in long games players near them could crash. Fixed, and existing saves clean themselves when the first player joins.
+A new world with the same name as a deleted one no longer inherits the old factions and relationships (the old mod save is kept as a copy).
+Members on a car expedition could fall through the map and never come back.
+Gathered items went into any chest instead of the right category chest.
+A dismissed member with a crime trait could leave the whole base stuck "in combat".
+Training never gave the Experienced and Master traits; it now gives the game's own trait.
+Expeditions could show no tasks at all.
+Surrendered people were killed by members, and members kept hitting prisoners.
+Visitors came through the wrong gate; they now use the main entrance. Their thanks shows as a speech bubble.
+Riding home through the main gate never reached the stable.
+Searching a prisoner showed "DEAD BODY" instead of the name.
+Some game lines in the history had no translation.
+Sweeping now really clears everything around you, including the map's litter and the dirt on the floor of the game's houses.
+Many smaller fixes from four full code reviews.
